@@ -1,0 +1,110 @@
+{
+  "usa_real_estate": {
+    "dataset": "USA Real Estate Dataset (Listings)",
+    "file": "realtor-data.zip.csv",
+    "total_records": 2226382,
+    "columns": 12,
+    "valid_records": 2224553,
+    "invalid_or_incomplete_records": 1829,
+    "duplicate_records": 0,
+    "missing_value_pct": {
+      "brokered_by": 0.2,
+      "price": 0.07,
+      "bed": 21.62,
+      "bath": 22.99,
+      "acre_lot": 14.62,
+      "street": 0.49,
+      "city": 0.06,
+      "zip_code": 0.01,
+      "house_size": 25.53,
+      "prev_sold_date": 32.98
+    },
+    "outlier_counts_iqr": {
+      "price": 171600,
+      "bed": 118920,
+      "bath": 79075,
+      "acre_lot": 292418,
+      "house_size": 77850
+    },
+    "price_summary": {
+      "min": 1.0,
+      "median": 325000.0,
+      "mean": 524261.5,
+      "max": 2147483600.0
+    }
+  },
+  "king_county": {
+    "dataset": "King County House Sales (Historical Transactions)",
+    "file": "kc_house_data.csv",
+    "total_records": 21613,
+    "columns": 21,
+    "valid_records": 21613,
+    "invalid_or_incomplete_records": 0,
+    "duplicate_records": 0,
+    "missing_value_pct": {},
+    "outlier_counts_iqr": {
+      "price": 1146,
+      "bedrooms": 546,
+      "bathrooms": 571,
+      "sqft_living": 572,
+      "sqft_lot": 2425
+    },
+    "price_summary": {
+      "min": 75000.0,
+      "median": 450000.0,
+      "mean": 540088.14,
+      "max": 7700000.0
+    }
+  },
+  "ames": {
+    "dataset": "Ames Housing Dataset (Historical Transactions)",
+    "file": "AmesHousing.csv",
+    "total_records": 2930,
+    "columns": 82,
+    "valid_records": 2930,
+    "invalid_or_incomplete_records": 0,
+    "duplicate_records": 0,
+    "missing_value_pct": {
+      "Lot Frontage": 16.72,
+      "Alley": 93.24,
+      "Mas Vnr Type": 60.58,
+      "Mas Vnr Area": 0.78,
+      "Bsmt Qual": 2.73,
+      "Bsmt Cond": 2.73,
+      "Bsmt Exposure": 2.83,
+      "BsmtFin Type 1": 2.73,
+      "BsmtFin SF 1": 0.03,
+      "BsmtFin Type 2": 2.76,
+      "BsmtFin SF 2": 0.03,
+      "Bsmt Unf SF": 0.03,
+      "Total Bsmt SF": 0.03,
+      "Electrical": 0.03,
+      "Bsmt Full Bath": 0.07,
+      "Bsmt Half Bath": 0.07,
+      "Fireplace Qu": 48.53,
+      "Garage Type": 5.36,
+      "Garage Yr Blt": 5.43,
+      "Garage Finish": 5.43,
+      "Garage Cars": 0.03,
+      "Garage Area": 0.03,
+      "Garage Qual": 5.43,
+      "Garage Cond": 5.43,
+      "Pool QC": 99.56,
+      "Fence": 80.48,
+      "Misc Feature": 96.38
+    },
+    "outlier_counts_iqr": {
+      "SalePrice": 137,
+      "Gr Liv Area": 75,
+      "Lot Area": 127,
+      "Total Bsmt SF": 123,
+      "Garage Area": 42
+    },
+    "price_summary": {
+      "min": 12789.0,
+      "median": 160000.0,
+      "mean": 180796.06,
+      "max": 755000.0
+    }
+  }
+}

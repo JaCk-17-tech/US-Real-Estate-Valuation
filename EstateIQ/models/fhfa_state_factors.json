@@ -1,0 +1,359 @@
+{
+  "Alabama": {
+    "abbrev": "AL",
+    "hpi_2022_q1": 431.3,
+    "hpi_latest": 546.83,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.2679
+  },
+  "Alaska": {
+    "abbrev": "AK",
+    "hpi_2022_q1": 390.98,
+    "hpi_latest": 509.28,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.3026
+  },
+  "Arizona": {
+    "abbrev": "AZ",
+    "hpi_2022_q1": 639.63,
+    "hpi_latest": 728.43,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.1388
+  },
+  "Arkansas": {
+    "abbrev": "AR",
+    "hpi_2022_q1": 373.34,
+    "hpi_latest": 486.23,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.3024
+  },
+  "California": {
+    "abbrev": "CA",
+    "hpi_2022_q1": 866.68,
+    "hpi_latest": 970.58,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.1199
+  },
+  "Colorado": {
+    "abbrev": "CO",
+    "hpi_2022_q1": 773.35,
+    "hpi_latest": 851.79,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.1014
+  },
+  "Connecticut": {
+    "abbrev": "CT",
+    "hpi_2022_q1": 521.15,
+    "hpi_latest": 747.84,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.435
+  },
+  "Delaware": {
+    "abbrev": "DE",
+    "hpi_2022_q1": 607.05,
+    "hpi_latest": 786.38,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.2954
+  },
+  "District of Columbia": {
+    "abbrev": "DC",
+    "hpi_2022_q1": 1053.39,
+    "hpi_latest": 1033.38,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 0.981
+  },
+  "Florida": {
+    "abbrev": "FL",
+    "hpi_2022_q1": 677.38,
+    "hpi_latest": 822.09,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.2136
+  },
+  "Georgia": {
+    "abbrev": "GA",
+    "hpi_2022_q1": 524.13,
+    "hpi_latest": 665.67,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.27
+  },
+  "Hawaii": {
+    "abbrev": "HI",
+    "hpi_2022_q1": 798.73,
+    "hpi_latest": 940.81,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.1779
+  },
+  "Idaho": {
+    "abbrev": "ID",
+    "hpi_2022_q1": 751.57,
+    "hpi_latest": 871.65,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.1598
+  },
+  "Illinois": {
+    "abbrev": "IL",
+    "hpi_2022_q1": 418.31,
+    "hpi_latest": 575.01,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.3746
+  },
+  "Indiana": {
+    "abbrev": "IN",
+    "hpi_2022_q1": 409.76,
+    "hpi_latest": 545.05,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.3302
+  },
+  "Iowa": {
+    "abbrev": "IA",
+    "hpi_2022_q1": 370.3,
+    "hpi_latest": 475.38,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.2838
+  },
+  "Kansas": {
+    "abbrev": "KS",
+    "hpi_2022_q1": 373.73,
+    "hpi_latest": 494.87,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.3241
+  },
+  "Kentucky": {
+    "abbrev": "KY",
+    "hpi_2022_q1": 449.07,
+    "hpi_latest": 591.11,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.3163
+  },
+  "Louisiana": {
+    "abbrev": "LA",
+    "hpi_2022_q1": 341.43,
+    "hpi_latest": 385.83,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.13
+  },
+  "Maine": {
+    "abbrev": "ME",
+    "hpi_2022_q1": 761.47,
+    "hpi_latest": 1063.11,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.3961
+  },
+  "Maryland": {
+    "abbrev": "MD",
+    "hpi_2022_q1": 597.14,
+    "hpi_latest": 722.5,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.2099
+  },
+  "Massachusetts": {
+    "abbrev": "MA",
+    "hpi_2022_q1": 1031.74,
+    "hpi_latest": 1329.78,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.2889
+  },
+  "Michigan": {
+    "abbrev": "MI",
+    "hpi_2022_q1": 443.16,
+    "hpi_latest": 589.22,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.3296
+  },
+  "Minnesota": {
+    "abbrev": "MN",
+    "hpi_2022_q1": 508.77,
+    "hpi_latest": 616.79,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.2123
+  },
+  "Mississippi": {
+    "abbrev": "MS",
+    "hpi_2022_q1": 343.31,
+    "hpi_latest": 439.67,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.2807
+  },
+  "Missouri": {
+    "abbrev": "MO",
+    "hpi_2022_q1": 441.4,
+    "hpi_latest": 581.6,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.3176
+  },
+  "Montana": {
+    "abbrev": "MT",
+    "hpi_2022_q1": 652.59,
+    "hpi_latest": 827.36,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.2678
+  },
+  "Nebraska": {
+    "abbrev": "NE",
+    "hpi_2022_q1": 428.48,
+    "hpi_latest": 558.18,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.3027
+  },
+  "Nevada": {
+    "abbrev": "NV",
+    "hpi_2022_q1": 553.0,
+    "hpi_latest": 573.78,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.0376
+  },
+  "New Hampshire": {
+    "abbrev": "NH",
+    "hpi_2022_q1": 667.59,
+    "hpi_latest": 908.51,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.3609
+  },
+  "New Jersey": {
+    "abbrev": "NJ",
+    "hpi_2022_q1": 681.78,
+    "hpi_latest": 977.49,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.4337
+  },
+  "New Mexico": {
+    "abbrev": "NM",
+    "hpi_2022_q1": 445.1,
+    "hpi_latest": 566.24,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.2722
+  },
+  "New York": {
+    "abbrev": "NY",
+    "hpi_2022_q1": 869.84,
+    "hpi_latest": 1202.44,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.3824
+  },
+  "North Carolina": {
+    "abbrev": "NC",
+    "hpi_2022_q1": 546.49,
+    "hpi_latest": 712.21,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.3032
+  },
+  "North Dakota": {
+    "abbrev": "ND",
+    "hpi_2022_q1": 427.0,
+    "hpi_latest": 545.64,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.2778
+  },
+  "Ohio": {
+    "abbrev": "OH",
+    "hpi_2022_q1": 390.47,
+    "hpi_latest": 529.8,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.3568
+  },
+  "Oklahoma": {
+    "abbrev": "OK",
+    "hpi_2022_q1": 320.43,
+    "hpi_latest": 400.03,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.2484
+  },
+  "Oregon": {
+    "abbrev": "OR",
+    "hpi_2022_q1": 775.64,
+    "hpi_latest": 844.07,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.0882
+  },
+  "Pennsylvania": {
+    "abbrev": "PA",
+    "hpi_2022_q1": 559.06,
+    "hpi_latest": 743.45,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.3298
+  },
+  "Rhode Island": {
+    "abbrev": "RI",
+    "hpi_2022_q1": 768.72,
+    "hpi_latest": 1057.25,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.3753
+  },
+  "South Carolina": {
+    "abbrev": "SC",
+    "hpi_2022_q1": 537.99,
+    "hpi_latest": 718.7,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.3359
+  },
+  "South Dakota": {
+    "abbrev": "SD",
+    "hpi_2022_q1": 514.78,
+    "hpi_latest": 648.4,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.2596
+  },
+  "Tennessee": {
+    "abbrev": "TN",
+    "hpi_2022_q1": 554.18,
+    "hpi_latest": 711.4,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.2837
+  },
+  "Texas": {
+    "abbrev": "TX",
+    "hpi_2022_q1": 457.84,
+    "hpi_latest": 530.96,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.1597
+  },
+  "Utah": {
+    "abbrev": "UT",
+    "hpi_2022_q1": 753.4,
+    "hpi_latest": 856.1,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.1363
+  },
+  "Vermont": {
+    "abbrev": "VT",
+    "hpi_2022_q1": 647.07,
+    "hpi_latest": 889.49,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.3746
+  },
+  "Virginia": {
+    "abbrev": "VA",
+    "hpi_2022_q1": 598.39,
+    "hpi_latest": 788.83,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.3183
+  },
+  "Washington": {
+    "abbrev": "WA",
+    "hpi_2022_q1": 908.04,
+    "hpi_latest": 1023.89,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.1276
+  },
+  "West Virginia": {
+    "abbrev": "WV",
+    "hpi_2022_q1": 283.85,
+    "hpi_latest": 372.45,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.3121
+  },
+  "Wisconsin": {
+    "abbrev": "WI",
+    "hpi_2022_q1": 462.83,
+    "hpi_latest": 655.37,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.416
+  },
+  "Wyoming": {
+    "abbrev": "WY",
+    "hpi_2022_q1": 419.62,
+    "hpi_latest": 530.63,
+    "latest_period": "2026 Q3",
+    "factor_2022_to_latest": 1.2645
+  }
+}

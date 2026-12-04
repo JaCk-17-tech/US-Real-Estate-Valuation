@@ -1,0 +1,124 @@
+{
+  "king_county_2026_test": {
+    "sample_size": 3000,
+    "comps_coverage_pct": 96.97,
+    "optimal_weights": {
+      "w_ml": 0.75,
+      "w_comps": 0.25
+    },
+    "ml_only": {
+      "r2": 0.8185,
+      "mae": 167765.82,
+      "rmse": 329929.07,
+      "medae": 89394.0,
+      "mdape_pct": 9.18,
+      "within_5_pct": 29.93,
+      "within_10_pct": 53.1,
+      "within_15_pct": 70.0
+    },
+    "comps_only": {
+      "r2": 0.8083,
+      "mae": 178318.54,
+      "rmse": 328325.32,
+      "medae": 101028.71,
+      "mdape_pct": 10.5,
+      "within_5_pct": 26.3,
+      "within_10_pct": 48.4,
+      "within_15_pct": 64.42
+    },
+    "hybrid": {
+      "r2": 0.8382,
+      "mae": 162175.1,
+      "rmse": 311516.4,
+      "medae": 87856.73,
+      "mdape_pct": 8.9,
+      "within_5_pct": 30.8,
+      "within_10_pct": 54.03,
+      "within_15_pct": 71.03
+    },
+    "by_price": [
+      {
+        "segment": "< $750K",
+        "count": 936,
+        "mae": 74331.96,
+        "mdape_pct": 7.97,
+        "within_10_pct": 57.91
+      },
+      {
+        "segment": "$750K\u2013$1.25M",
+        "count": 1073,
+        "mae": 118087.54,
+        "mdape_pct": 8.84,
+        "within_10_pct": 54.52
+      },
+      {
+        "segment": "$1.25M\u2013$2M",
+        "count": 687,
+        "mae": 190923.26,
+        "mdape_pct": 8.86,
+        "within_10_pct": 54.44
+      },
+      {
+        "segment": "> $2M",
+        "count": 304,
+        "mae": 523284.13,
+        "mdape_pct": 13.66,
+        "within_10_pct": 39.47
+      }
+    ],
+    "by_zip": [
+      {
+        "zipcode": "98042",
+        "count": 105,
+        "mae": 131700.02,
+        "mdape_pct": 6.89,
+        "within_10_pct": 65.71
+      },
+      {
+        "zipcode": "98115",
+        "count": 97,
+        "mae": 191177.56,
+        "mdape_pct": 12.02,
+        "within_10_pct": 43.3
+      },
+      {
+        "zipcode": "98103",
+        "count": 90,
+        "mae": 147161.27,
+        "mdape_pct": 9.34,
+        "within_10_pct": 52.22
+      },
+      {
+        "zipcode": "98034",
+        "count": 86,
+        "mae": 167268.79,
+        "mdape_pct": 10.42,
+        "within_10_pct": 47.67
+      },
+      {
+        "zipcode": "98023",
+        "count": 84,
+        "mae": 64519.98,
+        "mdape_pct": 6.52,
+        "within_10_pct": 64.29
+      },
+      {
+        "zipcode": "98038",
+        "count": 84,
+        "mae": 72202.48,
+        "mdape_pct": 4.85,
+        "within_10_pct": 69.05
+      }
+    ]
+  },
+  "ames_2010_test": {
+    "r2": 0.9054,
+    "mae": 14827.75,
+    "rmse": 22924.67,
+    "medae": 9781.84,
+    "mdape_pct": 6.16,
+    "within_5_pct": 43.11,
+    "within_10_pct": 70.09,
+    "within_15_pct": 80.35
+  }
+}

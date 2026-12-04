@@ -1,0 +1,17 @@
+{
+  "raw_sales_rows": 2452888,
+  "sales_2022_plus_rows": 238856,
+  "final_clean_rows": 69232,
+  "min_sale_date": "2022-01-01",
+  "max_sale_date": "2026-11-25",
+  "median_price": 950000.0,
+  "mean_price": 1188133.71,
+  "unique_zipcodes": 87,
+  "yearly_counts": {
+    "2022": 17086,
+    "2023": 12453,
+    "2024": 13955,
+    "2025": 13892,
+    "2026": 11846
+  }
+}

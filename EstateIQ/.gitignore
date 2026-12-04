@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Processed caches & large extracted CSVs
+data/processed/
+*.pkl
+*.parquet
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+.streamlit/secrets.toml
+# Large datasets
+EstateIQ/data/external/
+EstateIQ/data/raw/
+Data/Raw/
+
+# Frontend dependencies and cache
+EstateIQ/frontend/node_modules/
+EstateIQ/frontend/.next/
+
+# Python environment
+EstateIQ/venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+*.pem
+# Large datasets
+data/external/
+data/raw/
+
+# Frontend dependencies
+frontend/node_modules/
+frontend/.next/
+
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+*.pem

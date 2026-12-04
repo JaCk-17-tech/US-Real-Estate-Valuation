@@ -1,0 +1,359 @@
+{
+  "South Dakota": {
+    "month": 202610,
+    "median_listing_price": 368550.0,
+    "median_listing_ppsf": 199.0,
+    "active_listing_count": 3535,
+    "median_days_on_market": 62
+  },
+  "Oregon": {
+    "month": 202610,
+    "median_listing_price": 549900.0,
+    "median_listing_ppsf": 298.0,
+    "active_listing_count": 18124,
+    "median_days_on_market": 79
+  },
+  "West Virginia": {
+    "month": 202610,
+    "median_listing_price": 259999.0,
+    "median_listing_ppsf": 147.0,
+    "active_listing_count": 4468,
+    "median_days_on_market": 60
+  },
+  "Montana": {
+    "month": 202610,
+    "median_listing_price": 620000.0,
+    "median_listing_ppsf": 320.0,
+    "active_listing_count": 5634,
+    "median_days_on_market": 82
+  },
+  "California": {
+    "month": 202610,
+    "median_listing_price": 719000.0,
+    "median_listing_ppsf": 452.0,
+    "active_listing_count": 74992,
+    "median_days_on_market": 57
+  },
+  "North Carolina": {
+    "month": 202610,
+    "median_listing_price": 399900.0,
+    "median_listing_ppsf": 212.0,
+    "active_listing_count": 50180,
+    "median_days_on_market": 71
+  },
+  "New Hampshire": {
+    "month": 202610,
+    "median_listing_price": 569900.0,
+    "median_listing_ppsf": 307.0,
+    "active_listing_count": 3779,
+    "median_days_on_market": 55
+  },
+  "Michigan": {
+    "month": 202610,
+    "median_listing_price": 299900.0,
+    "median_listing_ppsf": 186.0,
+    "active_listing_count": 30291,
+    "median_days_on_market": 51
+  },
+  "Hawaii": {
+    "month": 202610,
+    "median_listing_price": 718000.0,
+    "median_listing_ppsf": 709.0,
+    "active_listing_count": 6536,
+    "median_days_on_market": 89
+  },
+  "Maryland": {
+    "month": 202610,
+    "median_listing_price": 424894.0,
+    "median_listing_ppsf": 227.0,
+    "active_listing_count": 18230,
+    "median_days_on_market": 48
+  },
+  "Connecticut": {
+    "month": 202610,
+    "median_listing_price": 510000.0,
+    "median_listing_ppsf": 279.0,
+    "active_listing_count": 6232,
+    "median_days_on_market": 42
+  },
+  "Colorado": {
+    "month": 202610,
+    "median_listing_price": 550000.0,
+    "median_listing_ppsf": 278.0,
+    "active_listing_count": 33105,
+    "median_days_on_market": 72
+  },
+  "District of Columbia": {
+    "month": 202610,
+    "median_listing_price": 549000.0,
+    "median_listing_ppsf": 486.0,
+    "active_listing_count": 3046,
+    "median_days_on_market": 49
+  },
+  "Idaho": {
+    "month": 202610,
+    "median_listing_price": 589999.0,
+    "median_listing_ppsf": 290.0,
+    "active_listing_count": 8624,
+    "median_days_on_market": 65
+  },
+  "Louisiana": {
+    "month": 202610,
+    "median_listing_price": 269000.0,
+    "median_listing_ppsf": 151.0,
+    "active_listing_count": 16173,
+    "median_days_on_market": 77
+  },
+  "Alaska": {
+    "month": 202610,
+    "median_listing_price": 435000.0,
+    "median_listing_ppsf": 260.0,
+    "active_listing_count": 2196,
+    "median_days_on_market": 68
+  },
+  "Vermont": {
+    "month": 202610,
+    "median_listing_price": 498375.0,
+    "median_listing_ppsf": 267.0,
+    "active_listing_count": 2880,
+    "median_days_on_market": 78
+  },
+  "Tennessee": {
+    "month": 202610,
+    "median_listing_price": 425000.0,
+    "median_listing_ppsf": 220.0,
+    "active_listing_count": 37486,
+    "median_days_on_market": 69
+  },
+  "Maine": {
+    "month": 202610,
+    "median_listing_price": 449000.0,
+    "median_listing_ppsf": 277.0,
+    "active_listing_count": 6528,
+    "median_days_on_market": 66
+  },
+  "Massachusetts": {
+    "month": 202610,
+    "median_listing_price": 699900.0,
+    "median_listing_ppsf": 407.0,
+    "active_listing_count": 15119,
+    "median_days_on_market": 44
+  },
+  "Illinois": {
+    "month": 202610,
+    "median_listing_price": 319900.0,
+    "median_listing_ppsf": 185.0,
+    "active_listing_count": 23875,
+    "median_days_on_market": 39
+  },
+  "New Mexico": {
+    "month": 202610,
+    "median_listing_price": 399000.0,
+    "median_listing_ppsf": 215.0,
+    "active_listing_count": 7390,
+    "median_days_on_market": 84
+  },
+  "Florida": {
+    "month": 202610,
+    "median_listing_price": 409900.0,
+    "median_listing_ppsf": 250.0,
+    "active_listing_count": 149401,
+    "median_days_on_market": 79
+  },
+  "North Dakota": {
+    "month": 202610,
+    "median_listing_price": 365000.0,
+    "median_listing_ppsf": 173.0,
+    "active_listing_count": 2309,
+    "median_days_on_market": 61
+  },
+  "Oklahoma": {
+    "month": 202610,
+    "median_listing_price": 295000.0,
+    "median_listing_ppsf": 162.0,
+    "active_listing_count": 17315,
+    "median_days_on_market": 67
+  },
+  "Indiana": {
+    "month": 202610,
+    "median_listing_price": 294900.0,
+    "median_listing_ppsf": 162.0,
+    "active_listing_count": 20160,
+    "median_days_on_market": 54
+  },
+  "Arizona": {
+    "month": 202610,
+    "median_listing_price": 459900.0,
+    "median_listing_ppsf": 260.0,
+    "active_listing_count": 32340,
+    "median_days_on_market": 64
+  },
+  "Nevada": {
+    "month": 202610,
+    "median_listing_price": 479000.0,
+    "median_listing_ppsf": 266.0,
+    "active_listing_count": 14041,
+    "median_days_on_market": 60
+  },
+  "Texas": {
+    "month": 202610,
+    "median_listing_price": 350000.0,
+    "median_listing_ppsf": 179.0,
+    "active_listing_count": 135141,
+    "median_days_on_market": 68
+  },
+  "Alabama": {
+    "month": 202610,
+    "median_listing_price": 324900.0,
+    "median_listing_ppsf": 165.0,
+    "active_listing_count": 22750,
+    "median_days_on_market": 73
+  },
+  "Minnesota": {
+    "month": 202610,
+    "median_listing_price": 375000.0,
+    "median_listing_ppsf": 195.0,
+    "active_listing_count": 19462,
+    "median_days_on_market": 51
+  },
+  "Wyoming": {
+    "month": 202610,
+    "median_listing_price": 485000.0,
+    "median_listing_ppsf": 213.0,
+    "active_listing_count": 2570,
+    "median_days_on_market": 72
+  },
+  "Ohio": {
+    "month": 202610,
+    "median_listing_price": 282500.0,
+    "median_listing_ppsf": 167.0,
+    "active_listing_count": 26471,
+    "median_days_on_market": 46
+  },
+  "Mississippi": {
+    "month": 202610,
+    "median_listing_price": 290000.0,
+    "median_listing_ppsf": 150.0,
+    "active_listing_count": 9790,
+    "median_days_on_market": 78
+  },
+  "Virginia": {
+    "month": 202610,
+    "median_listing_price": 450000.0,
+    "median_listing_ppsf": 232.0,
+    "active_listing_count": 27086,
+    "median_days_on_market": 50
+  },
+  "Missouri": {
+    "month": 202610,
+    "median_listing_price": 299900.0,
+    "median_listing_ppsf": 171.0,
+    "active_listing_count": 22257,
+    "median_days_on_market": 58
+  },
+  "South Carolina": {
+    "month": 202610,
+    "median_listing_price": 359000.0,
+    "median_listing_ppsf": 199.0,
+    "active_listing_count": 29555,
+    "median_days_on_market": 70
+  },
+  "New York": {
+    "month": 202610,
+    "median_listing_price": 614900.0,
+    "median_listing_ppsf": 379.0,
+    "active_listing_count": 42656,
+    "median_days_on_market": 60
+  },
+  "Arkansas": {
+    "month": 202610,
+    "median_listing_price": 315000.0,
+    "median_listing_ppsf": 166.0,
+    "active_listing_count": 15219,
+    "median_days_on_market": 72
+  },
+  "Iowa": {
+    "month": 202610,
+    "median_listing_price": 282500.0,
+    "median_listing_ppsf": 173.0,
+    "active_listing_count": 12107,
+    "median_days_on_market": 61
+  },
+  "Kansas": {
+    "month": 202610,
+    "median_listing_price": 295000.0,
+    "median_listing_ppsf": 156.0,
+    "active_listing_count": 8491,
+    "median_days_on_market": 56
+  },
+  "Utah": {
+    "month": 202610,
+    "median_listing_price": 575000.0,
+    "median_listing_ppsf": 252.0,
+    "active_listing_count": 15457,
+    "median_days_on_market": 71
+  },
+  "Nebraska": {
+    "month": 202610,
+    "median_listing_price": 330000.0,
+    "median_listing_ppsf": 167.0,
+    "active_listing_count": 6244,
+    "median_days_on_market": 48
+  },
+  "Washington": {
+    "month": 202610,
+    "median_listing_price": 629950.0,
+    "median_listing_ppsf": 337.0,
+    "active_listing_count": 28677,
+    "median_days_on_market": 61
+  },
+  "Kentucky": {
+    "month": 202610,
+    "median_listing_price": 300000.0,
+    "median_listing_ppsf": 174.0,
+    "active_listing_count": 14439,
+    "median_days_on_market": 57
+  },
+  "Georgia": {
+    "month": 202610,
+    "median_listing_price": 386990.0,
+    "median_listing_ppsf": 187.0,
+    "active_listing_count": 53943,
+    "median_days_on_market": 67
+  },
+  "Pennsylvania": {
+    "month": 202610,
+    "median_listing_price": 304900.0,
+    "median_listing_ppsf": 188.0,
+    "active_listing_count": 30405,
+    "median_days_on_market": 52
+  },
+  "New Jersey": {
+    "month": 202610,
+    "median_listing_price": 550000.0,
+    "median_listing_ppsf": 311.0,
+    "active_listing_count": 21759,
+    "median_days_on_market": 45
+  },
+  "Rhode Island": {
+    "month": 202610,
+    "median_listing_price": 569900.0,
+    "median_listing_ppsf": 374.0,
+    "active_listing_count": 2093,
+    "median_days_on_market": 38
+  },
+  "Wisconsin": {
+    "month": 202610,
+    "median_listing_price": 385000.0,
+    "median_listing_ppsf": 216.0,
+    "active_listing_count": 16036,
+    "median_days_on_market": 47
+  },
+  "Delaware": {
+    "month": 202610,
+    "median_listing_price": 479900.0,
+    "median_listing_ppsf": 228.0,
+    "active_listing_count": 3640,
+    "median_days_on_market": 59
+  }
+}

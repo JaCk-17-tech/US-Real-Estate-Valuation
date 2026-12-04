@@ -1,0 +1,1 @@
+"""EstateIQ FastAPI backend package."""

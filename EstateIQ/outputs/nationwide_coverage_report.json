@@ -1,0 +1,915 @@
+{
+  "best_model_name": "HistGradientBoosting (Log-Target)",
+  "total_clean_sold_records": 691122,
+  "date_coverage": "2021-10-18 to 2022-05-06",
+  "validation_comparison": [
+    {
+      "key": "hist_gb",
+      "model": "HistGradientBoosting (Log-Target)",
+      "r2": 0.8165,
+      "mae": 104432.44,
+      "rmse": 244661.47,
+      "medae": 51831.71,
+      "mdape_pct": 14.34,
+      "within_5_pct": 18.69,
+      "within_10_pct": 36.46,
+      "within_15_pct": 51.9
+    },
+    {
+      "key": "random_forest",
+      "model": "Random Forest (Log-Target)",
+      "r2": 0.8002,
+      "mae": 107294.34,
+      "rmse": 255295.08,
+      "medae": 52952.88,
+      "mdape_pct": 14.52,
+      "within_5_pct": 18.58,
+      "within_10_pct": 36.13,
+      "within_15_pct": 51.39
+    },
+    {
+      "key": "extra_trees",
+      "model": "Extra Trees (Log-Target)",
+      "r2": 0.7961,
+      "mae": 107976.26,
+      "rmse": 257847.65,
+      "medae": 53399.18,
+      "mdape_pct": 14.7,
+      "within_5_pct": 18.39,
+      "within_10_pct": 35.55,
+      "within_15_pct": 50.91
+    },
+    {
+      "key": "ridge",
+      "model": "Ridge Regression",
+      "r2": 0.6726,
+      "mae": 149971.18,
+      "rmse": 326776.88,
+      "medae": 84534.96,
+      "mdape_pct": 22.79,
+      "within_5_pct": 12.28,
+      "within_10_pct": 24.0,
+      "within_15_pct": 34.97
+    }
+  ],
+  "overall_untouched_test": {
+    "r2": 0.8182,
+    "mae": 110724.01,
+    "rmse": 249996.48,
+    "medae": 54846.22,
+    "mdape_pct": 13.97,
+    "within_5_pct": 19.17,
+    "within_10_pct": 37.24,
+    "within_15_pct": 53.11
+  },
+  "wa_2026_hpi_crosscheck": {
+    "r2": 0.7572,
+    "mae": 208374.81,
+    "rmse": 381604.52,
+    "medae": 121772.26,
+    "mdape_pct": 12.79,
+    "within_5_pct": 22.1,
+    "within_10_pct": 40.37,
+    "within_15_pct": 57.27
+  },
+  "prediction_interval": {
+    "rel_low_pct": -0.2168,
+    "rel_high_pct": 0.4053
+  },
+  "state_coverage_registry": {
+    "Alabama": {
+      "state": "Alabama",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 5971,
+      "test_records": 459,
+      "latest_sold_date": "2022-04-27",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.2679,
+      "test_metrics": {
+        "r2": 0.7201,
+        "mae": 76701.88,
+        "rmse": 205143.16,
+        "medae": 40929.84,
+        "mdape_pct": 16.28,
+        "within_5_pct": 17.43,
+        "within_10_pct": 32.9,
+        "within_15_pct": 44.66
+      }
+    },
+    "Alaska": {
+      "state": "Alaska",
+      "tier": "tier_3_insufficient",
+      "total_sold_records_2021_2022": 0,
+      "test_records": 0,
+      "latest_sold_date": null,
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.3026,
+      "test_metrics": null
+    },
+    "Arizona": {
+      "state": "Arizona",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 30720,
+      "test_records": 6053,
+      "latest_sold_date": "2022-05-04",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.1388,
+      "test_metrics": {
+        "r2": 0.8131,
+        "mae": 89906.16,
+        "rmse": 207992.41,
+        "medae": 49844.33,
+        "mdape_pct": 11.99,
+        "within_5_pct": 21.87,
+        "within_10_pct": 42.46,
+        "within_15_pct": 60.22
+      }
+    },
+    "Arkansas": {
+      "state": "Arkansas",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 2940,
+      "test_records": 438,
+      "latest_sold_date": "2022-05-02",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.3024,
+      "test_metrics": {
+        "r2": 0.6675,
+        "mae": 78742.87,
+        "rmse": 154454.94,
+        "medae": 37574.58,
+        "mdape_pct": 13.53,
+        "within_5_pct": 13.7,
+        "within_10_pct": 35.84,
+        "within_15_pct": 54.34
+      }
+    },
+    "California": {
+      "state": "California",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 116245,
+      "test_records": 16805,
+      "latest_sold_date": "2022-05-05",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.1199,
+      "test_metrics": {
+        "r2": 0.8232,
+        "mae": 174948.49,
+        "rmse": 351453.78,
+        "medae": 87682.28,
+        "mdape_pct": 12.37,
+        "within_5_pct": 21.4,
+        "within_10_pct": 41.81,
+        "within_15_pct": 58.67
+      }
+    },
+    "Colorado": {
+      "state": "Colorado",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 4426,
+      "test_records": 778,
+      "latest_sold_date": "2022-05-03",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.1014,
+      "test_metrics": {
+        "r2": 0.5366,
+        "mae": 139087.18,
+        "rmse": 410009.76,
+        "medae": 54813.58,
+        "mdape_pct": 12.66,
+        "within_5_pct": 22.24,
+        "within_10_pct": 42.8,
+        "within_15_pct": 55.78
+      }
+    },
+    "Connecticut": {
+      "state": "Connecticut",
+      "tier": "tier_3_insufficient",
+      "total_sold_records_2021_2022": 57,
+      "test_records": 0,
+      "latest_sold_date": "2022-04-12",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.435,
+      "test_metrics": null
+    },
+    "Delaware": {
+      "state": "Delaware",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 3007,
+      "test_records": 135,
+      "latest_sold_date": "2022-04-22",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.2954,
+      "test_metrics": {
+        "r2": 0.8685,
+        "mae": 73565.23,
+        "rmse": 96853.3,
+        "medae": 52585.11,
+        "mdape_pct": 15.12,
+        "within_5_pct": 14.07,
+        "within_10_pct": 31.85,
+        "within_15_pct": 49.63
+      }
+    },
+    "District of Columbia": {
+      "state": "District of Columbia",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 3441,
+      "test_records": 162,
+      "latest_sold_date": "2022-04-23",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 0.981,
+      "test_metrics": {
+        "r2": 0.6225,
+        "mae": 170206.22,
+        "rmse": 386340.89,
+        "medae": 91871.29,
+        "mdape_pct": 13.85,
+        "within_5_pct": 19.75,
+        "within_10_pct": 35.8,
+        "within_15_pct": 56.79
+      }
+    },
+    "Florida": {
+      "state": "Florida",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 69372,
+      "test_records": 7689,
+      "latest_sold_date": "2022-04-27",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.2136,
+      "test_metrics": {
+        "r2": 0.7125,
+        "mae": 125489.58,
+        "rmse": 311068.14,
+        "medae": 56989.94,
+        "mdape_pct": 17.28,
+        "within_5_pct": 15.01,
+        "within_10_pct": 30.52,
+        "within_15_pct": 44.67
+      }
+    },
+    "Georgia": {
+      "state": "Georgia",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 23770,
+      "test_records": 1925,
+      "latest_sold_date": "2022-04-25",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.27,
+      "test_metrics": {
+        "r2": 0.6782,
+        "mae": 78244.29,
+        "rmse": 196288.46,
+        "medae": 48122.99,
+        "mdape_pct": 14.28,
+        "within_5_pct": 20.1,
+        "within_10_pct": 36.73,
+        "within_15_pct": 52.16
+      }
+    },
+    "Hawaii": {
+      "state": "Hawaii",
+      "tier": "tier_3_insufficient",
+      "total_sold_records_2021_2022": 209,
+      "test_records": 68,
+      "latest_sold_date": "2022-05-05",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.1779,
+      "test_metrics": null
+    },
+    "Idaho": {
+      "state": "Idaho",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 4206,
+      "test_records": 767,
+      "latest_sold_date": "2022-05-05",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.1598,
+      "test_metrics": {
+        "r2": 0.5216,
+        "mae": 93928.74,
+        "rmse": 189160.33,
+        "medae": 56242.69,
+        "mdape_pct": 12.21,
+        "within_5_pct": 20.99,
+        "within_10_pct": 40.55,
+        "within_15_pct": 58.54
+      }
+    },
+    "Illinois": {
+      "state": "Illinois",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 26770,
+      "test_records": 4931,
+      "latest_sold_date": "2022-04-30",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.3746,
+      "test_metrics": {
+        "r2": 0.7797,
+        "mae": 73597.1,
+        "rmse": 158788.34,
+        "medae": 42521.44,
+        "mdape_pct": 15.19,
+        "within_5_pct": 17.22,
+        "within_10_pct": 34.17,
+        "within_15_pct": 49.42
+      }
+    },
+    "Indiana": {
+      "state": "Indiana",
+      "tier": "tier_3_insufficient",
+      "total_sold_records_2021_2022": 95,
+      "test_records": 14,
+      "latest_sold_date": "2022-04-29",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.3302,
+      "test_metrics": null
+    },
+    "Iowa": {
+      "state": "Iowa",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 8288,
+      "test_records": 679,
+      "latest_sold_date": "2022-04-29",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.2838,
+      "test_metrics": {
+        "r2": 0.7051,
+        "mae": 55842.27,
+        "rmse": 83610.49,
+        "medae": 37020.2,
+        "mdape_pct": 18.2,
+        "within_5_pct": 14.58,
+        "within_10_pct": 29.6,
+        "within_15_pct": 40.65
+      }
+    },
+    "Kansas": {
+      "state": "Kansas",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 3364,
+      "test_records": 209,
+      "latest_sold_date": "2022-04-30",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.3241,
+      "test_metrics": {
+        "r2": 0.6323,
+        "mae": 43410.55,
+        "rmse": 65045.32,
+        "medae": 27521.45,
+        "mdape_pct": 19.55,
+        "within_5_pct": 13.4,
+        "within_10_pct": 24.4,
+        "within_15_pct": 37.8
+      }
+    },
+    "Kentucky": {
+      "state": "Kentucky",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 5414,
+      "test_records": 457,
+      "latest_sold_date": "2022-04-28",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.3163,
+      "test_metrics": {
+        "r2": 0.6637,
+        "mae": 61477.69,
+        "rmse": 109145.69,
+        "medae": 38734.18,
+        "mdape_pct": 16.75,
+        "within_5_pct": 15.54,
+        "within_10_pct": 31.29,
+        "within_15_pct": 43.76
+      }
+    },
+    "Louisiana": {
+      "state": "Louisiana",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 2330,
+      "test_records": 372,
+      "latest_sold_date": "2022-05-02",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.13,
+      "test_metrics": {
+        "r2": 0.6431,
+        "mae": 56622.98,
+        "rmse": 88819.85,
+        "medae": 39062.09,
+        "mdape_pct": 18.97,
+        "within_5_pct": 9.95,
+        "within_10_pct": 23.39,
+        "within_15_pct": 39.78
+      }
+    },
+    "Maine": {
+      "state": "Maine",
+      "tier": "tier_3_insufficient",
+      "total_sold_records_2021_2022": 0,
+      "test_records": 0,
+      "latest_sold_date": null,
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.3961,
+      "test_metrics": null
+    },
+    "Maryland": {
+      "state": "Maryland",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 23564,
+      "test_records": 1305,
+      "latest_sold_date": "2022-04-23",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.2099,
+      "test_metrics": {
+        "r2": 0.7442,
+        "mae": 85793.48,
+        "rmse": 151635.18,
+        "medae": 53521.72,
+        "mdape_pct": 14.06,
+        "within_5_pct": 20.77,
+        "within_10_pct": 37.55,
+        "within_15_pct": 52.8
+      }
+    },
+    "Massachusetts": {
+      "state": "Massachusetts",
+      "tier": "tier_3_insufficient",
+      "total_sold_records_2021_2022": 26954,
+      "test_records": 1,
+      "latest_sold_date": "2022-04-19",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.2889,
+      "test_metrics": null
+    },
+    "Michigan": {
+      "state": "Michigan",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 4972,
+      "test_records": 674,
+      "latest_sold_date": "2022-04-29",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.3296,
+      "test_metrics": {
+        "r2": 0.6984,
+        "mae": 59754.0,
+        "rmse": 100347.15,
+        "medae": 34944.21,
+        "mdape_pct": 16.88,
+        "within_5_pct": 15.28,
+        "within_10_pct": 29.08,
+        "within_15_pct": 43.92
+      }
+    },
+    "Minnesota": {
+      "state": "Minnesota",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 17412,
+      "test_records": 2686,
+      "latest_sold_date": "2022-05-02",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.2123,
+      "test_metrics": {
+        "r2": 0.6633,
+        "mae": 78603.44,
+        "rmse": 152209.18,
+        "medae": 45165.19,
+        "mdape_pct": 14.17,
+        "within_5_pct": 18.24,
+        "within_10_pct": 36.37,
+        "within_15_pct": 52.49
+      }
+    },
+    "Mississippi": {
+      "state": "Mississippi",
+      "tier": "tier_3_insufficient",
+      "total_sold_records_2021_2022": 1203,
+      "test_records": 71,
+      "latest_sold_date": "2022-04-27",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.2807,
+      "test_metrics": null
+    },
+    "Missouri": {
+      "state": "Missouri",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 13165,
+      "test_records": 1265,
+      "latest_sold_date": "2022-04-29",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.3176,
+      "test_metrics": {
+        "r2": 0.7738,
+        "mae": 60230.77,
+        "rmse": 104854.35,
+        "medae": 37159.88,
+        "mdape_pct": 16.4,
+        "within_5_pct": 15.57,
+        "within_10_pct": 30.83,
+        "within_15_pct": 45.93
+      }
+    },
+    "Montana": {
+      "state": "Montana",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 1976,
+      "test_records": 383,
+      "latest_sold_date": "2022-04-29",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.2678,
+      "test_metrics": {
+        "r2": 0.6749,
+        "mae": 153404.1,
+        "rmse": 259365.27,
+        "medae": 90967.28,
+        "mdape_pct": 18.77,
+        "within_5_pct": 13.58,
+        "within_10_pct": 24.28,
+        "within_15_pct": 39.69
+      }
+    },
+    "Nebraska": {
+      "state": "Nebraska",
+      "tier": "tier_3_insufficient",
+      "total_sold_records_2021_2022": 153,
+      "test_records": 10,
+      "latest_sold_date": "2022-04-27",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.3027,
+      "test_metrics": null
+    },
+    "Nevada": {
+      "state": "Nevada",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 3570,
+      "test_records": 549,
+      "latest_sold_date": "2022-05-05",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.0376,
+      "test_metrics": {
+        "r2": 0.7858,
+        "mae": 106553.83,
+        "rmse": 290872.53,
+        "medae": 47582.92,
+        "mdape_pct": 10.73,
+        "within_5_pct": 26.23,
+        "within_10_pct": 47.91,
+        "within_15_pct": 66.3
+      }
+    },
+    "New Hampshire": {
+      "state": "New Hampshire",
+      "tier": "tier_3_insufficient",
+      "total_sold_records_2021_2022": 78,
+      "test_records": 0,
+      "latest_sold_date": "2022-04-15",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.3609,
+      "test_metrics": null
+    },
+    "New Jersey": {
+      "state": "New Jersey",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 7915,
+      "test_records": 128,
+      "latest_sold_date": "2022-04-22",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.4337,
+      "test_metrics": {
+        "r2": 0.8011,
+        "mae": 66737.79,
+        "rmse": 134928.4,
+        "medae": 45536.75,
+        "mdape_pct": 13.64,
+        "within_5_pct": 20.31,
+        "within_10_pct": 36.72,
+        "within_15_pct": 56.25
+      }
+    },
+    "New Mexico": {
+      "state": "New Mexico",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 6575,
+      "test_records": 958,
+      "latest_sold_date": "2022-05-04",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.2722,
+      "test_metrics": {
+        "r2": 0.799,
+        "mae": 77092.9,
+        "rmse": 140512.64,
+        "medae": 42706.52,
+        "mdape_pct": 15.29,
+        "within_5_pct": 19.42,
+        "within_10_pct": 36.64,
+        "within_15_pct": 49.16
+      }
+    },
+    "New York": {
+      "state": "New York",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 23130,
+      "test_records": 347,
+      "latest_sold_date": "2022-04-21",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.3824,
+      "test_metrics": {
+        "r2": 0.7918,
+        "mae": 202892.78,
+        "rmse": 415435.22,
+        "medae": 72566.19,
+        "mdape_pct": 19.54,
+        "within_5_pct": 14.99,
+        "within_10_pct": 29.11,
+        "within_15_pct": 42.36
+      }
+    },
+    "North Carolina": {
+      "state": "North Carolina",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 18401,
+      "test_records": 1657,
+      "latest_sold_date": "2022-04-27",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.3032,
+      "test_metrics": {
+        "r2": 0.6932,
+        "mae": 86929.83,
+        "rmse": 173819.1,
+        "medae": 48844.54,
+        "mdape_pct": 15.34,
+        "within_5_pct": 17.62,
+        "within_10_pct": 34.94,
+        "within_15_pct": 48.88
+      }
+    },
+    "North Dakota": {
+      "state": "North Dakota",
+      "tier": "tier_3_insufficient",
+      "total_sold_records_2021_2022": 21,
+      "test_records": 3,
+      "latest_sold_date": "2022-04-29",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.2778,
+      "test_metrics": null
+    },
+    "Ohio": {
+      "state": "Ohio",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 18734,
+      "test_records": 1644,
+      "latest_sold_date": "2022-04-29",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.3568,
+      "test_metrics": {
+        "r2": 0.6908,
+        "mae": 49731.37,
+        "rmse": 74494.23,
+        "medae": 34329.65,
+        "mdape_pct": 19.54,
+        "within_5_pct": 13.69,
+        "within_10_pct": 26.95,
+        "within_15_pct": 39.48
+      }
+    },
+    "Oklahoma": {
+      "state": "Oklahoma",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 16294,
+      "test_records": 1715,
+      "latest_sold_date": "2022-05-02",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.2484,
+      "test_metrics": {
+        "r2": 0.7063,
+        "mae": 57429.14,
+        "rmse": 108285.4,
+        "medae": 34195.51,
+        "mdape_pct": 15.55,
+        "within_5_pct": 15.98,
+        "within_10_pct": 32.89,
+        "within_15_pct": 48.28
+      }
+    },
+    "Oregon": {
+      "state": "Oregon",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 10972,
+      "test_records": 2449,
+      "latest_sold_date": "2022-05-05",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.0882,
+      "test_metrics": {
+        "r2": 0.7005,
+        "mae": 112009.52,
+        "rmse": 184077.02,
+        "medae": 75057.23,
+        "mdape_pct": 14.41,
+        "within_5_pct": 18.5,
+        "within_10_pct": 35.2,
+        "within_15_pct": 52.02
+      }
+    },
+    "Pennsylvania": {
+      "state": "Pennsylvania",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 24975,
+      "test_records": 1028,
+      "latest_sold_date": "2022-04-27",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.3298,
+      "test_metrics": {
+        "r2": 0.7966,
+        "mae": 73617.99,
+        "rmse": 119873.94,
+        "medae": 47698.61,
+        "mdape_pct": 18.46,
+        "within_5_pct": 14.01,
+        "within_10_pct": 28.02,
+        "within_15_pct": 43.0
+      }
+    },
+    "Rhode Island": {
+      "state": "Rhode Island",
+      "tier": "tier_3_insufficient",
+      "total_sold_records_2021_2022": 4605,
+      "test_records": 2,
+      "latest_sold_date": "2022-04-16",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.3753,
+      "test_metrics": null
+    },
+    "South Carolina": {
+      "state": "South Carolina",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 5226,
+      "test_records": 358,
+      "latest_sold_date": "2022-04-25",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.3359,
+      "test_metrics": {
+        "r2": 0.6169,
+        "mae": 91761.89,
+        "rmse": 203548.47,
+        "medae": 45802.76,
+        "mdape_pct": 16.16,
+        "within_5_pct": 16.2,
+        "within_10_pct": 31.01,
+        "within_15_pct": 48.04
+      }
+    },
+    "South Dakota": {
+      "state": "South Dakota",
+      "tier": "tier_3_insufficient",
+      "total_sold_records_2021_2022": 64,
+      "test_records": 3,
+      "latest_sold_date": "2022-04-29",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.2596,
+      "test_metrics": null
+    },
+    "Tennessee": {
+      "state": "Tennessee",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 3398,
+      "test_records": 585,
+      "latest_sold_date": "2022-04-27",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.2837,
+      "test_metrics": {
+        "r2": 0.5592,
+        "mae": 93704.22,
+        "rmse": 184562.19,
+        "medae": 55349.69,
+        "mdape_pct": 20.28,
+        "within_5_pct": 12.31,
+        "within_10_pct": 25.13,
+        "within_15_pct": 39.15
+      }
+    },
+    "Texas": {
+      "state": "Texas",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 71959,
+      "test_records": 10941,
+      "latest_sold_date": "2022-05-04",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.1597,
+      "test_metrics": {
+        "r2": 0.7367,
+        "mae": 83987.58,
+        "rmse": 196580.86,
+        "medae": 42471.62,
+        "mdape_pct": 12.81,
+        "within_5_pct": 21.41,
+        "within_10_pct": 40.84,
+        "within_15_pct": 57.06
+      }
+    },
+    "Utah": {
+      "state": "Utah",
+      "tier": "tier_3_insufficient",
+      "total_sold_records_2021_2022": 397,
+      "test_records": 54,
+      "latest_sold_date": "2022-05-02",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.1363,
+      "test_metrics": null
+    },
+    "Vermont": {
+      "state": "Vermont",
+      "tier": "tier_3_insufficient",
+      "total_sold_records_2021_2022": 3,
+      "test_records": 0,
+      "latest_sold_date": "2022-03-09",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.3746,
+      "test_metrics": null
+    },
+    "Virginia": {
+      "state": "Virginia",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 30644,
+      "test_records": 1455,
+      "latest_sold_date": "2022-04-25",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.3183,
+      "test_metrics": {
+        "r2": 0.7244,
+        "mae": 85233.78,
+        "rmse": 200991.28,
+        "medae": 48953.5,
+        "mdape_pct": 11.54,
+        "within_5_pct": 23.71,
+        "within_10_pct": 43.64,
+        "within_15_pct": 61.86
+      }
+    },
+    "Washington": {
+      "state": "Washington",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 33466,
+      "test_records": 5610,
+      "latest_sold_date": "2022-05-06",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.1276,
+      "test_metrics": {
+        "r2": 0.7931,
+        "mae": 128334.84,
+        "rmse": 242363.3,
+        "medae": 74612.0,
+        "mdape_pct": 13.25,
+        "within_5_pct": 20.32,
+        "within_10_pct": 38.5,
+        "within_15_pct": 55.42
+      }
+    },
+    "West Virginia": {
+      "state": "West Virginia",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 3030,
+      "test_records": 143,
+      "latest_sold_date": "2022-04-28",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.3121,
+      "test_metrics": {
+        "r2": 0.5898,
+        "mae": 59523.6,
+        "rmse": 85967.16,
+        "medae": 43130.4,
+        "mdape_pct": 19.31,
+        "within_5_pct": 11.89,
+        "within_10_pct": 28.67,
+        "within_15_pct": 35.66
+      }
+    },
+    "Wisconsin": {
+      "state": "Wisconsin",
+      "tier": "tier_2_hpi_indexed",
+      "total_sold_records_2021_2022": 7627,
+      "test_records": 1054,
+      "latest_sold_date": "2022-04-29",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.416,
+      "test_metrics": {
+        "r2": 0.562,
+        "mae": 74277.16,
+        "rmse": 131942.32,
+        "medae": 45034.19,
+        "mdape_pct": 18.51,
+        "within_5_pct": 16.41,
+        "within_10_pct": 28.46,
+        "within_15_pct": 41.56
+      }
+    },
+    "Wyoming": {
+      "state": "Wyoming",
+      "tier": "tier_3_insufficient",
+      "total_sold_records_2021_2022": 14,
+      "test_records": 1,
+      "latest_sold_date": "2022-04-28",
+      "fhfa_hpi_latest": "2026 Q3",
+      "fhfa_factor_2022_to_latest": 1.2645,
+      "test_metrics": null
+    }
+  }
+}
